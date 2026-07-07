@@ -23,10 +23,13 @@
     "strategic-planning"
   ],
   "author": "Anthropic Claude Code",
-  "license": "Internal",
+  "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "github.com:ARC345/brain-dump"
+    "url": "https://github.com/ARC345/brain-dump.git"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "engines": {
     "node": ">=14.0.0"
