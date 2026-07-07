@@ -1,0 +1,10 @@
+{
+  "name": "company-profile",
+  "description": "Put your company into words. Guided, adaptive commands that capture and deepen company and product strategy as atomic, git-tracked markdown files.",
+  "version": "2.0.0",
+  "author": {
+    "name": "ARC345"
+  },
+  "homepage": "https://github.com/ARC345/company-profile-skill",
+  "license": "MIT"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "company-profile-marketplace",
+  "owner": {
+    "name": "ARC345"
+  },
+  "plugins": [
+    {
+      "name": "company-profile",
+      "source": ".",
+      "description": "Put your company into words — guided commands that capture and deepen company and product strategy as git-tracked markdown."
+    }
+  ]
+}
